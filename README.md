@@ -27,7 +27,7 @@ I'm currently improving my programming and problem-solving skills by focusing on
 🌐 Web Development
 🚀 Building real-world projects
 🔍 Exploring new technologies
-<h3><b>🚀 Projects</b></h3> <p> 🚧 <b>Projects coming soon...</b> </p>
+
 
 I'm currently working on improving my skills and building projects using Java, Python, Django, and DSA.
 
