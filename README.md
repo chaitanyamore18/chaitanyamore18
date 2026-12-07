@@ -15,7 +15,7 @@ I'm currently improving my programming and problem-solving skills by focusing on
 
 🧠 Data Structures
 ⚡ Algorithms
-☕ Java
+🐍 Python
 💡 Problem Solving
 🧩 Logical Thinking
 🚀 Writing clean and efficient code
